@@ -1,0 +1,22 @@
+import csv
+
+with open('StudentsPerformance.csv') as file:
+        reader = csv.reader(file)
+        
+
+
+import statistics 
+
+data = {'StudentsPerformance.csv'}
+
+#mean
+mean_value = statistics.mean(data)
+print(f"Mean: {mean_value}")
+
+#median
+median_value = statistics.median(data)
+print(f"Median: {median_value}")
+
+#mode
+mode_value = statistics.mode(data)
+print(f"Mode: {mode_value}")
